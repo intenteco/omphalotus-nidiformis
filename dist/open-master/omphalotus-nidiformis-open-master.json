@@ -1,0 +1,246 @@
+{
+  "schema": "webizen.open-master/v1",
+  "taxon_iri": "https://ns.civics.au/entity/taxa/omphalotus-nidiformis",
+  "scientific_name": "Omphalotus nidiformis (Berk.) O.K.Mill.",
+  "guild": "fungi",
+  "source_note": "promoted verified neural-10d-v2 40k-tri mesh + 2048->1024 PBR atlas (Zlib KTX2)",
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "mesh": {
+    "vertices": 23582,
+    "triangles": 40000,
+    "min_y_m": 0.0,
+    "extents_m": [
+      0.1703,
+      0.1251,
+      0.22
+    ]
+  },
+  "skeletal_ibms": [
+    {
+      "name": "root_collar",
+      "index": 0,
+      "parent": null,
+      "position_m": [
+        0.00034,
+        0.0025,
+        -0.00021
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00034,
+        -0.0025,
+        0.00021,
+        1.0
+      ]
+    },
+    {
+      "name": "trunk_lower",
+      "index": 1,
+      "parent": 0,
+      "position_m": [
+        0.00034,
+        0.03504,
+        -0.00021
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00034,
+        -0.03504,
+        0.00021,
+        1.0
+      ]
+    },
+    {
+      "name": "trunk_mid",
+      "index": 2,
+      "parent": 1,
+      "position_m": [
+        0.00034,
+        0.06758,
+        -0.00021
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00034,
+        -0.06758,
+        0.00021,
+        1.0
+      ]
+    },
+    {
+      "name": "crown_hub",
+      "index": 3,
+      "parent": 2,
+      "position_m": [
+        0.00034,
+        0.09761,
+        -0.00021
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.00034,
+        -0.09761,
+        0.00021,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_ne",
+      "index": 4,
+      "parent": 3,
+      "position_m": [
+        0.04462,
+        0.10512,
+        0.05259
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.04462,
+        -0.10512,
+        -0.05259,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_nw",
+      "index": 5,
+      "parent": 3,
+      "position_m": [
+        -0.04394,
+        0.10512,
+        0.05259
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.04394,
+        -0.10512,
+        -0.05259,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_se",
+      "index": 6,
+      "parent": 3,
+      "position_m": [
+        0.04462,
+        0.10012,
+        -0.05301
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -0.04462,
+        -0.10012,
+        0.05301,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_sw",
+      "index": 7,
+      "parent": 3,
+      "position_m": [
+        -0.04394,
+        0.10012,
+        -0.05301
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.04394,
+        -0.10012,
+        0.05301,
+        1.0
+      ]
+    }
+  ],
+  "primary_10d_sha256": "57dff20de10eed8b2416a46dc6edebaea9910a413e84b74c026538bf5c5f9221"
+}

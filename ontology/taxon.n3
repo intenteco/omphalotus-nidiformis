@@ -1,23 +1,15 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix eco: <https://ns.civics.au/ontology/biosphere#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/omphalotus-nidiformis> a eco:FungalSpecimen ;
-    dct:title "Ghost Fungus" ;
-    dwc:scientificName "Omphalotus nidiformis" ;
-    dwc:vernacularName "Ghost fungus" ;
-    dwc:kingdom "Fungi" ;
-    dwc:order "Agaricales" ;
-    dwc:family "Marasmiaceae" ;
-    eco:bodyPlan "fungus" ;
-    eco:adultHeightM "0.15"^^xsd:decimal ;
-    eco:adultMassKg "0.08"^^xsd:decimal ;
-    eco:groundContact "y_0" ;
-    eco:subterraneanNetwork true ;
-    eco:nonViolent true ;
-    eco:wavelengthNm "530.0"^^xsd:decimal ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/omphalotus-nidiformis#socket_root_or_mycelium> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/omphalotus-nidiformis#socket_pollinator_or_substrate> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/omphalotus-nidiformis#socket_inflorescence_or_cap> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/omphalotus-nidiformis#socket_inspect> .
+taxon:omphalotus-nidiformis
+    a eco:TaxonEmbodiment, q42:HypermediaAssetManifest ;
+    dct:title "Omphalotus nidiformis (Berk.) O.K.Mill."@en ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    q42:domainGuild "fungi" ;
+    q42:extentX "0.1703" ;
+    q42:extentY "0.1251" ;
+    q42:extentZ "0.2200" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .
