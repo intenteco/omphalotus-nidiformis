@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 204864,
-    "path": "\\/?/<workspace>/eco-intent/omphalotus-nidiformis/dist/omphalotus-nidiformis.10d",
-    "sha256": "4d9fdbe40c478212f2d6bebd3c1cf19ebafcd7db70ecdea7f7509a86d7f6d476"
+    "bytes": 230592,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\omphalotus-nidiformis\\subd\\export\\omphalotus-nidiformis-pbr.10d",
+    "sha256": "6bd4d40470e52d5e1c0c8763db6d638d38c5c3d3fd96e6a3c221e81adaacad1c"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 134035,
+      "bytes": 4774655,
       "camera_distance_applied": 0.6546863317489624,
       "camera_distance_requested": 0.6546863317489624,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "6eb9bf2d4b760cbc142d5a27e6d94168dce539f49101859d7002710987ed6a76",
+      "sha256": "7d0e64d4069254e5814d5241b81578f70e32325274a149d3f9545a4afdb551f3",
       "width": 2048
     },
     {
-      "bytes": 122315,
+      "bytes": 4760465,
       "camera_distance_applied": 0.6546863317489624,
       "camera_distance_requested": 0.6546863317489624,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "90929c74cbbe0886757cb779df5f2dc522970571bbb819c1231a244062a14907",
+      "sha256": "4c8f6a11f526984ac126d271993347b0d313f0db0164ace816eeefbca058ecec",
       "width": 2048
     },
     {
-      "bytes": 155560,
+      "bytes": 4774006,
       "camera_distance_applied": 0.6546863317489624,
       "camera_distance_requested": 0.6546863317489624,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "7d390873ce2439b5c9a32a3ebb3f0aeee755791d1dfca35ab6588958d58d1531",
+      "sha256": "3cffefe7ddf74ca5ef5bf367f0de69289aadb1ab19af40ebaa4956f3dfcbac10",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-27",
-  "slug": "omphalotus-nidiformis",
-  "inspected_by_generator": false
+  ]
 }
