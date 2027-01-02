@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.8999183177948,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1344448,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_omphalotus-nidiformis_jymh6o_8\\omphalotus-nidiformis-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\omphalotus-nidiformis\\dist\\omphalotus-nidiformis-pbr.10d",
     "sha256": "36c960786ea0bf1d8f6cad890cb62ceb1f8ff3512c0357c8ff7e7a7a16f865db"
   },
   "textures": {
     "asset_key": "outputs/omphalotus-nidiformis-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_omphalotus-nidiformis_jymh6o_8\\stage\\omphalotus-nidiformis.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\omphalotus-nidiformis\\dist\\omphalotus-nidiformis.hmc",
     "hmc_sha256": "91be561a9602e52c0d9baa005401c9a8222b483c2aebfda1794f45e960882326",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4755107,
+      "bytes": 677858,
       "camera_distance_applied": 3.8999183177948,
       "camera_distance_requested": 3.8999183177948,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "ab783550caaf56db3f3d1b4779703366036cee6bb670586e70eb5bc5610c3f97",
-      "width": 2048
+      "height": 768,
+      "sha256": "2f6a33b4045a4c40add4250a4a31171795f8fdcf39899fe8c3f6d00f4f59df14",
+      "width": 768
     },
     {
-      "bytes": 4770238,
+      "bytes": 680601,
       "camera_distance_applied": 3.8999183177948,
       "camera_distance_requested": 3.8999183177948,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "60d1e4332cb8957d81011751cecccef2f27ee3c23627aa101dd607dc396f75b4",
-      "width": 2048
+      "height": 768,
+      "sha256": "64cb00fd6fcb194fb063addccbc276d9b97772824361a11b200db30c7582a8ca",
+      "width": 768
     },
     {
-      "bytes": 4762086,
+      "bytes": 678396,
       "camera_distance_applied": 3.8999183177948,
       "camera_distance_requested": 3.8999183177948,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "53abd1f2a9b07852647cd23e90382fa420ef5e9445b0e244710d1b8d69a454ec",
-      "width": 2048
+      "height": 768,
+      "sha256": "253a04fa9423bf6a06108a9a54ad90843e068d3ec0959516e1313d8fe98f410d",
+      "width": 768
     }
   ]
 }
