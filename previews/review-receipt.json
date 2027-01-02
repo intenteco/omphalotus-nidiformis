@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1344448,
-    "path": "\\\\?\\C:\\github\\eco-intent\\omphalotus-nidiformis\\dist\\omphalotus-nidiformis-pbr.10d",
+    "path": "omphalotus-nidiformis/dist/omphalotus-nidiformis-pbr.10d",
     "sha256": "36c960786ea0bf1d8f6cad890cb62ceb1f8ff3512c0357c8ff7e7a7a16f865db"
   },
   "textures": {
     "asset_key": "outputs/omphalotus-nidiformis-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\omphalotus-nidiformis\\dist\\omphalotus-nidiformis.hmc",
+    "hmc_path": "omphalotus-nidiformis/dist/omphalotus-nidiformis.hmc",
     "hmc_sha256": "91be561a9602e52c0d9baa005401c9a8222b483c2aebfda1794f45e960882326",
     "requested": 2,
     "resident": 2
